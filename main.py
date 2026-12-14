@@ -24,9 +24,9 @@ FORMULA = (
     "front-to-back], [LIGHT: softbox upper-left, white bounce right, "
     "thin rim light], on [BACKGROUND: seamless matte pastel/wet "
     "stone/natural linen], [ONE PROP proving use], true color, crisp "
-    "reflections, soft shadow, negative space, square crop, premium "
-    "e-commerce hero shot. Negative: no hands, people, text, logos, "
-    "clutter, warped labels, extra products."
+    "reflections, soft shadow, negative space, square crop, [STYLE: "
+    "premium e-commerce hero/minimal editorial]. Negative: no hands, "
+    "text, logos, clutter, warped labels, extra products."
 )
 
 EXAMPLE = (
@@ -70,7 +70,7 @@ def main() -> None:
     words = len(text.split())
     assert words < 120, f"entry is {words} words, cap is under 120"
     for slot in ("[PRODUCT:", "[ANGLE:", "[LENS:", "[LIGHT:",
-                 "[BACKGROUND:", "[ONE PROP", "EXAMPLE:"):
+                 "[BACKGROUND:", "[ONE PROP", "[STYLE:", "EXAMPLE:"):
         assert slot in text, f"missing slot {slot}"
 
 
